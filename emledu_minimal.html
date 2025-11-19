@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EMLEDU — Bolos no Pote</title>
+  <meta name="description" content="EMLEDU - Bolos no pote artesanais. Minimalista, elegante e prático.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #ffffff;
+      --text: #111111;
+      --muted: #6b6b6b;
+      --accent: #b30000; /* deep red */
+      --radius:12px;
+      --maxw:980px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      padding:28px 16px;
+    }
+    .container{max-width:var(--maxw);margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ff4d4d);
+      display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px;
+    }
+    h1{font-size:20px;margin:0}
+    nav a{color:var(--accent);text-decoration:none;font-weight:600}
+    .hero{display:flex;gap:28px;align-items:center;margin-top:22px}
+    .hero-left{flex:1}
+    .hero-title{font-size:28px;margin:0 0 8px 0}
+    .hero-sub{color:var(--muted);margin-bottom:16px}
+    .cta{display:inline-block;padding:12px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+    .card{background:#fff;border:1px solid #f0f0f0;padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+    .hero-right{width:360px;border-radius:12px;overflow:hidden}
+    .hero-right img{width:100%;height:100%;object-fit:cover;display:block}
+    section{margin-top:26px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start}
+    .ingredients ul{padding-left:18px;margin:8px 0;color:var(--muted)}
+    .order a{display:inline-block;margin-top:10px;color:var(--accent);text-decoration:none;font-weight:700}
+    footer{margin-top:36px;color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
+    @media(max-width:900px){
+      .hero{flex-direction:column}
+      .hero-right{width:100%;height:220px}
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">EM</div>
+        <div>
+          <h1>EMLEDU</h1>
+          <div style="color:var(--muted);font-size:13px">Bolos no pote — artesanal</div>
+        </div>
+      </div>
+      <nav><a href="#order">Pedir</a></nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-left">
+        <h2 class="hero-title">Sabor minimalista. Apresentação elegante.</h2>
+        <p class="hero-sub">Bolos no pote com receita caseira e ingredientes selecionados. Perfeito para presentes, festas e aquele momento especial.</p>
+        <a class="cta" href="https://wa.me/5577999560265?text=Olá!%20Quero%20fazer%20um%20pedido%20de%20bolo%20no%20pote.">Pedir pelo WhatsApp</a>
+      </div>
+      <div class="hero-right card">
+        <img src="/mnt/data/66C2D5BA-A110-453E-AC3E-2E56B9536072.jpeg" alt="Bolo no pote - EMLEDU">
+      </div>
+    </div>
+
+    <section class="grid">
+      <div>
+        <div class="card">
+          <h3>Sobre a EMLEDU</h3>
+          <p style="color:var(--muted);margin-top:6px">Produzimos bolos no pote com receitas testadas e muito cuidado na seleção dos ingredientes. Nosso foco é textura, sabor e apresentação minimalista.</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Ingredientes</h3>
+          <p style="color:var(--muted);margin-bottom:8px">Sempre frescos e de qualidade — removemos qualquer utilização de chantilly nas receitas.</p>
+          <div class="ingredients">
+            <ul>
+              <li>Farinha de trigo</li>
+              <li>Açúcar</li>
+              <li>Manteiga</li>
+              <li>Ovos</li>
+              <li>Leite condensado</li>
+              <li>Chocolate meio amargo</li>
+              <li>Frutas frescas (quando aplicável)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card order" id="order">
+          <h3>Como pedir</h3>
+          <p style="color:var(--muted);margin:6px 0">Basta clicar no botão abaixo para abrir uma conversa no WhatsApp com nosso número.</p>
+          <a href="https://wa.me/5577999560265?text=Olá!%20Quero%20fazer%20um%20pedido%20de%20bolo%20no%20pote." style="color:var(--accent);font-weight:700">+55 77 99956-0265</a>
+          <div style="margin-top:12px">
+            <a class="cta" href="https://wa.me/5577999560265?text=Olá!%20Quero%20fazer%20um%20pedido%20de%20bolo%20no%20pote.">Pedir agora</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>Avaliações</h3>
+          <p style="color:var(--muted);margin:6px 0">"Delicioso e com textura perfeita." — Cliente Satisfeito</p>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      © EMLEDU • Contato: <a href="mailto:emledu@example.com" style="color:var(--accent);text-decoration:none">emledu@example.com</a>
+    </footer>
+  </div>
+</body>
+</html>
