@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>EMLEDU — Bolos no Pote</title>
+<meta name="description" content="EMLEDU - Bolos no pote artesanais. Peça via WhatsApp e experimente sabores caseiros." />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#071025;
+    --card: rgba(255,255,255,0.03);
+    --muted:#9fb1c6;
+    --accent:#ff7a6b;
+    --accent-2:#ffd3c7;
+    --glass: rgba(255,255,255,0.04);
+    --radius:14px;
+    --maxw:1100px;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+    background: linear-gradient(180deg,#031026 0%, #071025 60%);
+    color:#eaf3fb;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    padding-bottom:60px;
+  }
+  .wrap{max-width:var(--maxw);margin:26px auto;padding:18px}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{display:flex;gap:14px;align-items:center}
+  .logo{
+    width:64px;height:64px;border-radius:12px;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    display:flex;align-items:center;justify-content:center;font-weight:800;color:#2b0a00;font-size:20px;box-shadow:0 8px 30px rgba(0,0,0,0.6);
+  }
+  h1{font-size:20px;margin:0}
+  .tagline{color:var(--muted);font-size:13px}
+  .hero{
+    display:grid;grid-template-columns:1fr 420px;gap:22px;align-items:center;margin-top:18px;
+  }
+  .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:22px;box-shadow:0 14px 36px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.03)}
+  .hero-title{font-size:28px;margin:0 0 8px 0}
+  .hero-sub{color:var(--muted);margin-bottom:14px}
+  .btn{
+    display:inline-block;background:linear-gradient(90deg,var(--accent),#ffb39f);color:#2a0b05;padding:12px 18px;border-radius:12px;font-weight:800;text-decoration:none;
+    box-shadow:0 10px 26px rgba(255,122,107,0.12);
+  }
+  .btn-outline{display:inline-block;padding:12px 16px;border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);text-decoration:none}
+  .hero-image{border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(2,6,23,0.6);height:320px}
+  .hero-image img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02)}
+  section{margin-top:28px}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--card);border-radius:12px;padding:16px;border:1px solid rgba(255,255,255,0.03)}
+  .card h3{margin:0 0 10px 0}
+  .ingredients li{color:var(--muted);margin:6px 0}
+  .order-form label{display:block;font-size:13px;color:var(--muted);margin:6px 0 6px}
+  .order-form input,.order-form textarea, .order-form select{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+  .order-row{display:flex;gap:10px}
+  .order-row .half{flex:1}
+  .reviews .review{border-left:4px solid rgba(255,255,255,0.03);padding:10px 12px;margin-bottom:12px;border-radius:8px}
+  .stars{color:#ffcfb8}
+  footer{margin-top:36px;color:var(--muted);font-size:13px;padding:18px 0;text-align:center}
+  @media(max-width:900px){
+    .hero{grid-template-columns:1fr;gap:14px}
+    .hero-image{height:220px}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">EM</div>
+        <div>
+          <h1>EMLEDU — Bolos no Pote</h1>
+          <div class="tagline">Artesanais • Fresquinhos • Entrega rápida</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <a class="btn" href="#order">Pedir</a>
+        <a class="btn-outline" href="#about">Ingredientes</a>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div class="hero-card">
+        <h2 class="hero-title">Sabor caseiro em cada colherada</h2>
+        <div class="hero-sub">Bolos no pote feitos com ingredientes selecionados. Encomende pelo WhatsApp e receba fresquinho.</div>
+
+        <div style="display:flex;gap:10px;align-items:center;margin-bottom:14px;flex-wrap:wrap">
+          <a class="btn" href="https://wa.me/5511999999999?text=Olá!%20Quero%20fazer%20um%20pedido" target="_blank" rel="noreferrer">Pedir pelo WhatsApp</a>
+          <a class="btn-outline" href="#order">Ver opções</a>
+        </div>
+
+        <div class="grid-3" style="margin-top:10px">
+          <div class="card"><h3>Feito à mão</h3><p style="color:var(--muted);margin:6px 0">Receitas artesanais e embalagens cuidadosas.</p></div>
+          <div class="card"><h3>Sabores</h3><p style="color:var(--muted);margin:6px 0">Chocolate Belga · Leite Ninho · Doce de Leite</p></div>
+          <div class="card"><h3>Entrega</h3><p style="color:var(--muted);margin:6px 0">Entrega local com agendamento por WhatsApp.</p></div>
+        </div>
+      </div>
+
+      <div class="hero-image" aria-hidden="true">
+        <!-- usando a foto que você enviou -->
+        <img src="/mnt/data/66C2D5BA-A110-453E-AC3E-2E56B9536072.jpeg" alt="Bolo no pote - EMLEDU">
+      </div>
+    </div>
+
+    <section id="about">
+      <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start">
+        <div style="flex:1;min-width:260px">
+          <div class="card">
+            <h3>Nossa história</h3>
+            <p style="color:var(--muted)">A EMLEDU nasceu da paixão por doces caseiros. Trabalhamos com ingredientes de qualidade e muito carinho.</p>
+            <h4 style="margin-top:12px">Ingredientes que usamos</h4>
+            <ul class="ingredients" style="padding-left:18px;margin-top:6px">
+              <li>Farinha especial e ovos caipiras</li>
+              <li>Leite fresco e leite condensado</li>
+              <li>Chocolate belga e cacau 70%</li>
+              <li>Frutas frescas e castanhas selecionadas</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="width:360px;min-width:260px">
+          <div class="card">
+            <h3>Por que isso importa?</h3>
+            <p style="color:var(--muted)">Ingredientes melhores significam textura, aroma e sabor superiores — e clientes felizes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="order">
+      <h2 style="margin:12px 0 8px 0">Faça seu pedido</h2>
+      <div class="grid-3">
+        <div class="card order-form">
+          <h3>Escolha</h3>
+          <label for="flavor">Sabor</label>
+          <select id="flavor">
+            <option>Chocolate Belga</option>
+            <option>Leite Ninho com Nutella</option>
+            <option>Doce de Leite</option>
+            <option>Prestígio</option>
+          </select>
+
+          <label for="size">Tamanho</label>
+          <select id="size"><option>Pote pequeno</option><option>Pote grande</option></select>
+
+          <div class="order-row" style="margin-top:10px">
+            <div class="half"><label for="name">Seu nome</label><input id="name" placeholder="Nome"></div>
+            <div class="half"><label for="phone">WhatsApp</label><input id="phone" placeholder="(xx) xxxxx-xxxx"></div>
+          </div>
+
+          <label for="notes">Observações</label>
+          <textarea id="notes" rows="3" placeholder="Ex: sem castanhas"></textarea>
+
+          <div style="margin-top:12px;display:flex;gap:8px;align-items:center">
+            <a class="btn" id="mailtoBtn" href="#">Enviar por WhatsApp</a>
+            <button onclick="submitQuick()" style="padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--muted)">Simular</button>
+          </div>
+
+          <p id="orderMsg" style="color:var(--muted);margin-top:10px"></p>
+        </div>
+
+        <div class="card reviews">
+          <h3>Avaliações</h3>
+          <div class="review"><div style="display:flex;justify-content:space-between;align-items:center"><strong>Mariana</strong><div class="stars">★★★★★</div></div><p style="color:var(--muted);margin:8px 0 0">Delicioso e cremoso.</p></div>
+
+          <div style="margin-top:10px">
+            <label style="display:block;color:var(--muted);margin-bottom:6px">Avalie você também</label>
+            <div style="display:flex;gap:8px;align-items:center">
+              <select id="rating"><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option></select>
+              <input id="reviewName" placeholder="Seu nome" style="padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+              <button onclick="postReview()" style="padding:8px 10px;border-radius:8px;background:linear-gradient(90deg,var(--accent),#ffb39f);color:#2a0b05;border:none">Enviar</button>
+            </div>
+            <p id="reviewMsg" style="color:var(--muted);margin-top:8px"></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Mais</h3>
+          <ul style="padding-left:18px;color:var(--muted)"><li>Combo 3 potes — desconto</li><li>Opções sem lactose</li><li>Encomendas para festas</li></ul>
+          <div style="margin-top:12px;color:var(--muted)">Pagamento: PIX / Dinheiro / Transferência</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © EMLEDU • Feito com carinho • <a href="mailto:emledu@example.com" style="color:var(--accent)">emledu@example.com</a>
+    </footer>
+  </div>
+
+<script>
+  function submitQuick(){
+    document.getElementById('orderMsg').textContent = 'Simulação: pedido preparado. Use o botão WhatsApp para enviar de verdade.';
+  }
+  function postReview(){
+    const name = document.getElementById('reviewName').value || 'Anon';
+    const stars = document.getElementById('rating').value;
+    localStorage.setItem('emledu-review-'+Date.now(), JSON.stringify({name,stars}));
+    document.getElementById('reviewMsg').textContent = 'Obrigado! Avaliação salva localmente.';
+  }
+  // atualiza link do WhatsApp com dados do formulário
+  function buildWhatsApp(){
+    const flavor = encodeURIComponent(document.getElementById('flavor').value);
+    const size = encodeURIComponent(document.getElementById('size').value);
+    const name = encodeURIComponent(document.getElementById('name').value || '');
+    const phone = document.getElementById('phone').value || '';
+    const notes = encodeURIComponent(document.getElementById('notes').value || '');
+    const text = `Olá! Quero um pedido: ${flavor} - ${size}. Nome: ${name}. ${notes}`;
+    // insira seu número (formato internacional sem zeros: 55 + DDD + número)
+    const phoneNumber = '5511999999999';
+    const url = 'https://wa.me/' + phoneNumber + '?text=' + text;
+    document.getElementById('mailtoBtn').href = url;
+  }
+  setInterval(buildWhatsApp,700);
+</script>
+</body>
+</html>
